@@ -1,0 +1,101 @@
+customer_id,gender,senior_citizen,partner,dependents,tenure,phone_service,multiple_lines,internet_service,online_security,online_backup,device_protection,tech_support,streaming_tv,streaming_movies,contract,paperless_billing,payment_method,monthly_charges,total_charges,location,customer_segment,churn
+C001,Male,0,Yes,No,12,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,29.85,358.2,New York,Enterprise,No
+C002,Female,0,No,No,2,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,56.95,113.9,California,SMB,Yes
+C003,Male,0,No,No,45,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,20.0,900.0,Texas,Consumer,No
+C004,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,53.85,107.7,Florida,SMB,Yes
+C005,Male,0,Yes,No,8,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.7,565.6,New York,Enterprise,Yes
+C006,Female,0,Yes,Yes,22,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),99.65,2190.3,California,Enterprise,No
+C007,Male,0,No,No,10,No,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,29.75,297.5,Texas,Consumer,No
+C008,Female,1,Yes,No,28,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,98.8,2764.4,Florida,SMB,Yes
+C009,Male,0,No,Yes,62,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Credit card (automatic),56.3,3488.6,New York,Consumer,No
+C010,Female,0,Yes,Yes,13,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),49.9,648.7,California,SMB,No
+C011,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.7,70.7,Texas,Consumer,Yes
+C012,Female,0,No,No,5,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,45.0,225.0,Florida,SMB,Yes
+C013,Male,0,Yes,No,38,Yes,No,DSL,Yes,No,No,Yes,No,No,One year,No,Credit card (automatic),54.9,2085.2,New York,Enterprise,No
+C014,Female,0,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,65.6,196.8,California,Consumer,Yes
+C015,Male,0,Yes,Yes,55,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),115.5,6351.45,Texas,Enterprise,No
+C016,Female,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.95,74.95,Florida,Consumer,Yes
+C017,Male,0,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,35.0,140.0,New York,SMB,Yes
+C018,Female,0,Yes,No,30,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic),95.0,2850.0,California,Enterprise,No
+C019,Male,0,No,No,16,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,20.0,320.0,Texas,Consumer,No
+C020,Female,0,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),115.5,8316.0,Florida,Enterprise,No
+C021,Male,1,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,68.8,137.6,New York,Consumer,Yes
+C022,Female,0,No,No,7,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,44.85,313.95,California,SMB,No
+C023,Male,0,Yes,No,24,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),65.15,1563.6,Texas,SMB,No
+C024,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.7,69.7,Florida,Consumer,Yes
+C025,Male,0,Yes,Yes,48,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),64.65,3103.2,New York,Enterprise,No
+C026,Female,1,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.45,223.35,California,Consumer,Yes
+C027,Male,0,No,No,9,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,80.65,725.85,Texas,SMB,Yes
+C028,Female,0,Yes,No,36,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,No,Bank transfer (automatic),54.65,1967.4,Florida,SMB,No
+C029,Male,0,No,Yes,60,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,20.0,1200.0,New York,Consumer,No
+C030,Female,0,Yes,No,14,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,94.95,1329.3,California,Enterprise,Yes
+C031,Male,0,No,No,6,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,34.25,205.5,Texas,Consumer,Yes
+C032,Female,0,Yes,Yes,42,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.0,4956.0,Florida,Enterprise,No
+C033,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,75.7,75.7,New York,Consumer,Yes
+C034,Female,0,No,No,11,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,50.4,554.4,California,SMB,No
+C035,Male,0,Yes,No,26,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),85.5,2223.0,Texas,Enterprise,No
+C036,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.3,140.6,Florida,Consumer,Yes
+C037,Male,0,No,No,18,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),59.9,1078.2,New York,SMB,No
+C038,Female,0,Yes,Yes,52,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),67.55,3512.6,California,Enterprise,No
+C039,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,72.0,72.0,Texas,Consumer,Yes
+C040,Female,0,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,35.75,143.0,Florida,Consumer,Yes
+C041,Male,0,Yes,No,32,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,100.65,3220.8,New York,Enterprise,No
+C042,Female,0,No,Yes,66,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic),55.25,3646.5,California,Consumer,No
+C043,Male,0,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,66.85,200.55,Texas,Consumer,Yes
+C044,Female,1,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,39.65,79.3,Florida,Consumer,Yes
+C045,Male,0,Yes,Yes,58,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),116.7,6768.6,New York,Enterprise,No
+C046,Female,0,No,No,5,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,44.25,221.25,California,SMB,Yes
+C047,Male,0,Yes,No,20,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,No,Mailed check,53.0,1060.0,Texas,SMB,No
+C048,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.75,70.75,Florida,Consumer,Yes
+C049,Male,0,No,Yes,44,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),20.0,880.0,New York,Consumer,No
+C050,Female,0,Yes,No,17,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,89.85,1527.45,California,SMB,Yes
+C051,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,73.5,73.5,Texas,Consumer,Yes
+C052,Female,0,Yes,Yes,64,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),68.8,4403.2,Florida,Enterprise,No
+C053,Male,0,No,No,6,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,67.7,406.2,New York,Consumer,Yes
+C054,Female,0,No,No,8,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,48.5,388.0,California,SMB,Yes
+C055,Male,0,Yes,No,40,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),109.5,4380.0,Texas,Enterprise,No
+C056,Female,0,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,34.65,69.3,Florida,Consumer,Yes
+C057,Male,0,Yes,Yes,70,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),113.25,7927.5,New York,Enterprise,No
+C058,Female,1,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.0,222.0,California,Consumer,Yes
+C059,Male,0,No,No,15,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,46.95,704.25,Texas,Consumer,No
+C060,Female,0,Yes,No,28,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,96.7,2707.6,Florida,Enterprise,No
+C061,Male,0,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,36.25,145.0,New York,Consumer,Yes
+C062,Female,0,Yes,Yes,50,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),20.0,1000.0,California,Consumer,No
+C063,Male,0,No,No,7,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,68.05,476.35,Texas,Consumer,Yes
+C064,Female,1,Yes,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,73.9,147.8,Florida,SMB,Yes
+C065,Male,0,Yes,No,35,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,One year,No,Bank transfer (automatic),66.0,2310.0,New York,Enterprise,No
+C066,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.95,69.95,California,Consumer,Yes
+C067,Male,0,Yes,Yes,56,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),68.25,3822.0,Texas,Enterprise,No
+C068,Female,0,No,No,9,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,84.45,760.05,Florida,SMB,Yes
+C069,Male,0,No,No,19,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,42.4,805.6,New York,Consumer,No
+C070,Female,0,Yes,No,46,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),103.7,4770.2,California,Enterprise,No
+C071,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.45,70.45,Texas,Consumer,Yes
+C072,Female,0,No,Yes,68,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),59.55,4049.4,Florida,Consumer,No
+C073,Male,0,Yes,No,23,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,78.45,1804.35,New York,SMB,Yes
+C074,Female,0,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,34.5,172.5,California,Consumer,Yes
+C075,Male,0,Yes,Yes,60,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),117.75,7065.0,Texas,Enterprise,No
+C076,Female,0,No,No,3,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,66.9,200.7,Florida,Consumer,Yes
+C077,Male,0,No,No,11,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Electronic check,51.95,571.45,New York,SMB,No
+C078,Female,1,Yes,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.7,74.7,California,Consumer,Yes
+C079,Male,0,Yes,No,34,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),104.8,3563.2,Texas,Enterprise,No
+C080,Female,0,No,No,6,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,19.85,119.1,Florida,Consumer,No
+C081,Male,0,Yes,Yes,72,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),68.4,4924.8,New York,Enterprise,No
+C082,Female,0,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,71.15,142.3,California,Consumer,Yes
+C083,Male,0,No,No,13,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,52.85,687.05,Texas,SMB,No
+C084,Female,0,Yes,No,41,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic),100.35,4114.35,Florida,Enterprise,No
+C085,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,70.85,70.85,New York,Consumer,Yes
+C086,Female,0,No,Yes,58,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),52.55,3047.9,California,Consumer,No
+C087,Male,0,Yes,No,27,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Credit card (automatic),92.35,2493.45,Texas,Enterprise,No
+C088,Female,0,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,35.5,142.0,Florida,Consumer,Yes
+C089,Male,0,Yes,Yes,65,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),20.0,1300.0,New York,Consumer,No
+C090,Female,0,No,No,8,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,79.65,637.2,California,SMB,Yes
+C091,Male,0,No,No,16,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,47.35,757.6,Texas,Consumer,No
+C092,Female,1,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,72.4,144.8,Florida,Consumer,Yes
+C093,Male,0,Yes,No,33,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Electronic check,98.15,3238.95,New York,Enterprise,No
+C094,Female,0,No,No,5,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,43.9,219.5,California,SMB,Yes
+C095,Male,0,Yes,Yes,70,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),114.6,8022.0,Texas,Enterprise,No
+C096,Female,0,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.4,69.4,Florida,Consumer,Yes
+C097,Male,0,No,No,21,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,57.6,1209.6,New York,SMB,No
+C098,Female,0,Yes,No,37,Yes,No,DSL,Yes,Yes,No,Yes,No,No,One year,No,Bank transfer (automatic),58.85,2177.45,California,Enterprise,No
+C099,Male,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,71.8,71.8,Texas,Consumer,Yes
+C100,Female,0,Yes,Yes,54,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),116.95,6315.3,Florida,Enterprise,No
